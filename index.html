@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>МЕТРО — Конец Света</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300&family=Oswald:wght@200;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <nav>
+      <a href="#" class="nav-logo">М — 2033</a>
+      <ul class="nav-links">
+        <li><a href="#lore">Вселенная</a></li>
+        <li><a href="#books">Трилогия</a></li>
+        <li><a href="#facts">Факты</a></li>
+        <li><a href="#map-section">Карта</a></li>
+        <li><a href="#gallery">Галерея</a></li>
+        <li><a href="#factions">Фракции</a></li>
+        <li><a href="#timeline">История</a></li>
+      </ul>
+    </nav>
+
+    <section id="hero">
+      <div class="tunnel-bg"></div>
+
+      <div class="hero-bg-wrap">
+        <img
+          src="img/moskva.jpg"
+          alt="Фон главного экрана"
+          style="
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: sepia(80%) contrast(1.2) brightness(0.22) hue-rotate(-5deg);
+          "
+        />
+      </div>
+
+      <div class="tunnel-arch">
+        <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+          <ellipse
+            cx="600"
+            cy="400"
+            rx="500"
+            ry="350"
+            fill="none"
+            stroke="rgba(200,134,10,0.05)"
+            stroke-width="1"
+          />
+          <ellipse
+            cx="600"
+            cy="400"
+            rx="400"
+            ry="280"
+            fill="none"
+            stroke="rgba(200,134,10,0.07)"
+            stroke-width="1"
+          />
+          <ellipse
+            cx="600"
+            cy="400"
+            rx="300"
+            ry="210"
+            fill="none"
+            stroke="rgba(200,134,10,0.09)"
+            stroke-width="1"
+          />
+          <ellipse
+            cx="600"
+            cy="400"
+            rx="200"
+            ry="140"
+            fill="none"
+            stroke="rgba(200,134,10,0.08)"
+            stroke-width="1"
+          />
+          <ellipse
+            cx="600"
+            cy="400"
+            rx="100"
+            ry="70"
+            fill="none"
+            stroke="rgba(200,134,10,0.06)"
+            stroke-width="1"
+          />
+          <line
+            x1="470"
+            y1="400"
+            x2="0"
+            y2="520"
+            stroke="rgba(200,134,10,0.07)"
+            stroke-width="1"
+          />
+          <line
+            x1="730"
+            y1="400"
+            x2="1200"
+            y2="520"
+            stroke="rgba(200,134,10,0.07)"
+            stroke-width="1"
+          />
+          <line
+            x1="475"
+            y1="420"
+            x2="0"
+            y2="545"
+            stroke="rgba(200,134,10,0.04)"
+            stroke-width="1"
+          />
+          <line
+            x1="725"
+            y1="420"
+            x2="1200"
+            y2="545"
+            stroke="rgba(200,134,10,0.04)"
+            stroke-width="1"
+          />
+        </svg>
+      </div>
+      <canvas id="particles"></canvas>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow">Дмитрий Глуховский · 2002 — 2015</div>
+        <h1 class="hero-title glitch" data-text="МЕТРО">МЕТРО</h1>
+        <div class="hero-subtitle">После конца</div>
+        <div class="hero-year-strip">
+          <div class="hero-year">2033</div>
+          <div class="hero-year">2034</div>
+          <div class="hero-year">2035</div>
+        </div>
+      </div>
+
+      <div class="scroll-hint">
+        <span>Спуститься</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <div id="quote">
+      <p class="big-quote">
+        Метро — это не просто подземка. Это последний оплот человечества, где в
+        темноте тоннелей выживают не только люди, но и их страхи, их надежды, их
+        грехи.
+      </p>
+      <div class="quote-author">— Дмитрий Глуховский</div>
+    </div>
+
+    <section id="lore">
+      <div class="container">
+        <div class="lore-grid">
+          <div>
+            <div class="section-label reveal">Предыстория</div>
+            <h2 class="section-title reveal reveal-delay-1">
+              Москва<br />после<br />апокалипсиса
+            </h2>
+            <div class="lore-text reveal reveal-delay-2">
+              <p>
+                2013 год. Ядерная война уничтожила поверхность Земли. Несколько
+                тысяч москвичей успели укрыться в метро — глубочайшей подземной
+                системе в мире, построенной ещё в советское время. Именно здесь,
+                на глубине десятков метров, зародилась новая цивилизация.
+              </p>
+              <p>
+                Станции превратились в города-государства. Линии — в торговые
+                пути. Валютой стали патроны. Политические фракции рвут власть:
+                жестокий Четвёртый Рейх, фанатики-коммунисты Красной Линии,
+                таинственный Орден Рейнджеров и торговая Ганза.
+              </p>
+              <p>
+                А на поверхности, где радиация ещё убивает всё живое — что-то
+                происходит. Что-то, что нельзя игнорировать.
+              </p>
+            </div>
+            <div class="reveal reveal-delay-3" style="margin-top: 3.5rem">
+              <div class="stat-row">
+                <span class="stat-label">Угроза</span>
+                <div class="stat-bar">
+                  <div class="stat-fill" style="width: 90%"></div>
+                </div>
+                <span class="stat-value">90%</span>
+              </div>
+              <div class="stat-row">
+                <span class="stat-label">Атмосфера</span>
+                <div class="stat-bar">
+                  <div class="stat-fill" style="width: 97%"></div>
+                </div>
+                <span class="stat-value">97%</span>
+              </div>
+              <div class="stat-row">
+                <span class="stat-label">Выживаемость</span>
+                <div class="stat-bar">
+                  <div class="stat-fill" style="width: 34%"></div>
+                </div>
+                <span class="stat-value">34%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lore-visual reveal reveal-delay-2">
+            <div class="lore-img-wrap">
+              <img
+                src="img/artyom_v_protivogaze.jpg"
+                alt="Артём в противогазе"
+                style="
+                  width: 100%;
+                  height: 100%;
+                  object-fit: cover;
+                  filter: sepia(50%) contrast(1.2) brightness(0.65)
+                    hue-rotate(-5deg);
+                "
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="books">
+      <div class="container">
+        <div class="section-label reveal">Трилогия</div>
+        <h2 class="section-title reveal reveal-delay-1">
+          Три книги.<br />Одна судьба.
+        </h2>
+      </div>
+      <div style="max-width: 1400px; margin: 0 auto; padding: 0 4.5rem">
+        <div class="books-grid reveal reveal-delay-2">
+          <div class="book-card">
+            <div class="book-cover-wrap">
+              <img
+                src="img/knuga_2033.jpg"
+                alt="Обложка Метро 2033"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="book-info">
+              <div class="book-num">I / 2033</div>
+              <div class="book-title">Метро 2033</div>
+              <p class="book-desc">
+                Артём — молодой житель станции ВДНХ. Тёмные — загадочные
+                существа из тоннелей — надвигаются на последние убежища людей.
+                Один отчаянный путь через всё метро до Полиса. Один шанс спасти
+                человечество.
+              </p>
+              <span class="book-tag">Дмитрий Глуховский · 2002</span>
+            </div>
+          </div>
+
+          <div class="book-card">
+            <div class="book-cover-wrap">
+              <img
+                src="img/kniga_2034.jpg"
+                alt="Обложка Метро 2034"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="book-info">
+              <div class="book-num">II / 2034</div>
+              <div class="book-title">Метро 2034</div>
+              <p class="book-desc">
+                Год спустя. Гомер — старый поэт — ищет историю, достойную
+                записи. Хантер — боец-призрак с тёмным прошлым. Саша — слепая
+                девочка, видящая мир иначе. Вместе они идут в сердце тьмы.
+              </p>
+              <span class="book-tag">Дмитрий Глуховский · 2009</span>
+            </div>
+          </div>
+
+          <div class="book-card">
+            <div class="book-cover-wrap">
+              <img
+                src="img/kniga_2035.jpg"
+                alt="Обложка Метро 2035"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="book-info">
+              <div class="book-num">III / 2035</div>
+              <div class="book-title">Метро 2035</div>
+              <p class="book-desc">
+                Артём больше не верит в правила. Слухи о выживших за пределами
+                Москвы не дают покоя. Вооружённый лишь радиоприёмником и
+                надеждой, он решается на невозможное — выйти на поверхность и
+                найти их.
+              </p>
+              <span class="book-tag">Дмитрий Глуховский · 2015</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="facts">
+      <div class="container">
+        <div class="section-label reveal">Интересные факты</div>
+        <h2 class="section-title reveal reveal-delay-1">Знаете ли<br />вы?</h2>
+        <p class="facts-intro reveal reveal-delay-2">
+          Вселенная Метро — это не только постапокалиптика. За каждой деталью
+          стоит история, исследование и обжигающая правда о людях.
+        </p>
+        <div class="facts-masonry">
+          <div class="fact-item large reveal">
+            <span class="fact-number">01</span>
+            <div class="fact-title">Роман начинался как интернет-текст</div>
+            <p class="fact-text">
+              Дмитрий Глуховский начал публиковать «Метро 2033» в интернете в
+              2002 году, когда ему было всего 22 года. Книга распространялась
+              бесплатно и собрала тысячи читателей задолго до официальной
+              публикации в 2005-м. Это один из первых примеров успешного
+              краудфандинга аудитории в России.
+            </p>
+          </div>
+          <div class="fact-item reveal reveal-delay-1">
+            <span class="fact-number">02</span>
+            <div class="fact-title">Реальное московское метро</div>
+            <p class="fact-text">
+              Все станции — настоящие. Глуховский лично изучал архитектуру
+              каждой из них. «Полис» — это реальная «Библиотека им. Ленина»,
+              один из красивейших залов советского метро.
+            </p>
+          </div>
+          <div class="fact-item reveal reveal-delay-2">
+            <span class="fact-number">03</span>
+            <div class="fact-title">Патроны — валюта</div>
+            <p class="fact-text">
+              Военные патроны 5.45×39 мм — денежная единица. Их ценят за
+              точность изготовления. Можно использовать как деньги или как
+              оружие — в зависимости от ситуации.
+            </p>
+          </div>
+          <div class="fact-item reveal reveal-delay-1">
+            <span class="fact-number">04</span>
+            <div class="fact-title">Игры — не пересказ</div>
+            <p class="fact-text">
+              Серия игр от 4A Games — самостоятельное произведение. Глуховский
+              лично участвовал в написании сценария к каждой части и следил за
+              соответствием духу книг.
+            </p>
+          </div>
+          <div class="fact-item large reveal reveal-delay-2">
+            <span class="fact-number">05</span>
+            <div class="fact-title">Вселенная выросла до 50+ книг</div>
+            <p class="fact-text">
+              Проект «Вселенная Метро 2033» объединил десятки авторов по всему
+              миру. Романы охватывают Санкт-Петербург, Харьков, Новосибирск,
+              Киев и другие города. Общий тираж серии превысил несколько
+              миллионов экземпляров — это одна из крупнейших
+              постапокалиптических вселенных в мире.
+            </p>
+          </div>
+          <div class="fact-item reveal reveal-delay-1">
+            <span class="fact-number">06</span>
+            <div class="fact-title">Тёмные — не монстры</div>
+            <p class="fact-text">
+              Главное откровение серии: Тёмные — следующая ступень эволюции
+              человека, способная к телепатической эмпатии. Люди уничтожили их
+              из страха перед непонятым.
+            </p>
+          </div>
+          <div class="fact-item reveal reveal-delay-2">
+            <span class="fact-number">07</span>
+            <div class="fact-title">Metro Exodus — на поверхности</div>
+            <p class="fact-text">
+              Третья игра серии впервые выводит игрока за пределы московского
+              метро — от зимней Волги до пустынь Каспия и сибирской тайги.
+              Постъядерная Россия во всей красоте и ужасе.
+            </p>
+          </div>
+          <div class="fact-item reveal">
+            <span class="fact-number">08</span>
+            <div class="fact-title">Реальный «Метро-2»</div>
+            <p class="fact-text">
+              По данным западных спецслужб, в СССР была построена параллельная
+              секретная система метро для правительства. Её существование
+              официально не подтверждено. В книге — это основа власти Ордена.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="atmosphere">
+      <div class="container">
+        <p class="atm-quote reveal">
+          Свет в конце тоннеля — не всегда спасение.<br />Иногда это фары
+          встречного поезда.
+        </p>
+        <p class="atm-note reveal reveal-delay-1">
+          — Из записей Артёма, станция Тимирязевская
+        </p>
+      </div>
+    </section>
+
+    <section id="map-section">
+      <div class="container">
+        <div class="section-label reveal">Территория</div>
+        <h2 class="section-title reveal reveal-delay-1">
+          Карта<br />выживания
+        </h2>
+        <p
+          style="
+            color: var(--text-dim);
+            max-width: 750px;
+            margin-bottom: 2rem;
+            font-size: 1.18rem;
+            line-height: 1.95;
+          "
+          class="reveal reveal-delay-2"
+        >
+          Московское метро — 200+ станций, поделённых на враждующие государства.
+          Каждая линия — отдельная история. Каждый тоннель — потенциальная
+          смерть.
+        </p>
+      </div>
+      <div class="map-outer">
+        <div class="map-container reveal">
+          <div class="map-img-wrap">
+            <img
+              src="img/karta.jpg"
+              alt="Карта метро"
+              style="width: 100%; height: 100%; object-fit: cover"
+            />
+          </div>
+          <div class="map-overlay-text">
+            Схематичная карта · Не для использования на поверхности
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="container">
+        <div class="section-label reveal">Скриншоты и арты</div>
+        <h2 class="section-title reveal reveal-delay-1">
+          Галерея<br />апокалипсиса
+        </h2>
+        <p class="gallery-subtitle reveal reveal-delay-2">
+          Кадры из игры и концептуальные работы художников вселенной.
+        </p>
+        <div class="gallery-grid reveal reveal-delay-3">
+          <div class="gallery-item wide">
+            <div class="gal-wrap">
+              <img
+                src="img/moskva.jpg"
+                alt="Поверхность Metro Exodus"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gal-caption">
+              <div class="gal-caption-txt">Москва · Anno 2033</div>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gal-wrap">
+              <img
+                src="img/stantsiya.jpeg"
+                alt="Интерьер станции"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gal-caption">
+              <div class="gal-caption-txt">Станция · Жизнь в подземелье</div>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gal-wrap">
+              <img
+                src="img/chernie.jpg"
+                alt="Тёмные и мутанты"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gal-caption">
+              <div class="gal-caption-txt">Существа тоннелей</div>
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gal-wrap">
+              <img
+                src="img/boyevayz_stsena.jpg"
+                alt="Боевая сцена"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gal-caption">
+              <div class="gal-caption-txt">В тоннелях нет безопасных мест</div>
+            </div>
+          </div>
+
+          <div class="gallery-item wide">
+            <div class="gal-wrap">
+              <img
+                src="img/exodus_poverhnost.jpg"
+                alt="Разрушенная Москва"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gal-caption">
+              <div class="gal-caption-txt">Поверхность · Запретная зона</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="characters">
+      <div class="container">
+        <div class="section-label reveal">Персонажи</div>
+        <h2 class="section-title reveal reveal-delay-1">
+          Голоса<br />подземелья
+        </h2>
+        <div class="char-grid reveal reveal-delay-2">
+          <div class="char-card">
+            <div class="char-img-wrap">
+              <img
+                src="img/Artyom.webp"
+                alt="Артём"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="char-info">
+              <div class="char-name">Артём</div>
+              <div class="char-role">Главный герой</div>
+              <p class="char-desc">
+                Молодой боец со станции ВДНХ. Его внутренний конфликт между
+                надеждой и жестокостью реальности — сердце всей трилогии.
+              </p>
+            </div>
+          </div>
+
+          <div class="char-card">
+            <div class="char-img-wrap">
+              <img
+                src="img/Hunter.webp"
+                alt="Хантер"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="char-info">
+              <div class="char-name">Хантер</div>
+              <div class="char-role">Рейнджер Ордена</div>
+              <p class="char-desc">
+                Загадочный ветеран, который знает о тоннелях всё. Пустые глаза,
+                но острая совесть — когда её позволяет себе.
+              </p>
+            </div>
+          </div>
+
+          <div class="char-card">
+            <div class="char-img-wrap">
+              <img
+                src="img/anna.jpg"
+                alt="Анна"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="char-info">
+              <div class="char-name">Анна</div>
+              <div class="char-role">Снайпер Полиса</div>
+              <p class="char-desc">
+                Дочь полковника Мельника. Прирождённый боец, который в глубине
+                души ищет то же, что и Артём — место, где можно дышать свободно.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="weapons">
+      <div class="container">
+        <div class="section-label reveal">Арсенал</div>
+        <h2 class="section-title reveal reveal-delay-1">
+          Оружие<br />выживших
+        </h2>
+        <p class="weapons-intro reveal reveal-delay-2">
+          В метро нет фабрик — есть умельцы. Оружие здесь чинят, переделывают,
+          собирают из обломков старого мира. Каждый ствол — история о том, как
+          ещё один человек решил не сдаваться.
+        </p>
+        <div class="weapons-grid reveal reveal-delay-3">
+          <div class="weapon-card">
+            <div class="weapon-img-wrap">
+              <img
+                src="img/tihar.jpg"
+                alt="Тихарь"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="weapon-name">Тихарь</div>
+            <div class="weapon-type">Пневматическая винтовка</div>
+            <p class="weapon-desc">
+              Самодельное пневматическое оружие на подшипниках. Тихое,
+              смертоносное, не требующее пороха — идеально для скрытных операций
+              в тёмных тоннелях.
+            </p>
+          </div>
+
+          <div class="weapon-card">
+            <div class="weapon-img-wrap">
+              <img
+                src="img/duplet.jpg"
+                alt="Дуплет"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="weapon-name">Дуплет</div>
+            <div class="weapon-type">Самодельный дробовик</div>
+            <p class="weapon-desc">
+              Два ствола — нет вопросов. Символ метровой самодеятельности:
+              грубый, надёжный и разрывающий всё на своём пути на близкой
+              дистанции.
+            </p>
+          </div>
+
+          <div class="weapon-card">
+            <div class="weapon-img-wrap">
+              <img
+                src="img/ak-47.webp"
+                alt="Калаш"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="weapon-name">Калаш</div>
+            <div class="weapon-type">Автомат АК-74</div>
+            <p class="weapon-desc">
+              Реликвия старого мира. Советская конструкция пережила ядерную
+              войну и всё ещё бьёт точно. Патроны к нему — твёрдая валюта метро.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="factions">
+      <div class="container">
+        <div class="section-label reveal">Политика</div>
+        <h2 class="section-title reveal reveal-delay-1">Фракции<br />метро</h2>
+        <div class="factions-row reveal reveal-delay-2">
+          <div class="faction-card">
+            <div class="faction-img-wrap">
+              <img
+                src="img/LL_Reich.webp"
+                alt="Четвёртый Рейх"
+                style="width: 100%; height: 100%; object-fit: contain"
+              />
+            </div>
+            <div
+              class="faction-bar"
+              style="background: linear-gradient(90deg, #8b1a1a, #c02020)"
+            ></div>
+            <div class="faction-name" style="color: #c05050">
+              Четвёртый Рейх
+            </div>
+            <p class="faction-desc">
+              Неонацисты Пушкинской линии. Фанатики расовой чистоты в мире, где
+              само понятие нормы давно утрачено. Жестокие и хорошо
+              организованные.
+            </p>
+          </div>
+
+          <div class="faction-card">
+            <div class="faction-img-wrap">
+              <img
+                src="img/krasnaya_liniya.webp"
+                alt="Красная Линия"
+                style="width: 100%; height: 100%; object-fit: contain"
+              />
+            </div>
+            <div
+              class="faction-bar"
+              style="background: linear-gradient(90deg, #8b0000, #cc0000)"
+            ></div>
+            <div class="faction-name" style="color: #cc4444">Красная Линия</div>
+            <p class="faction-desc">
+              Коммунисты-сталинисты. Обещают равенство и защиту — но лишь тем,
+              кто принимает систему. За красивыми лозунгами — железный кулак.
+            </p>
+          </div>
+
+          <div class="faction-card">
+            <div class="faction-img-wrap">
+              <img
+                src="img/ganza.webp"
+                alt="Ганза"
+                style="width: 100%; height: 100%; object-fit: contain"
+              />
+            </div>
+            <div
+              class="faction-bar"
+              style="background: linear-gradient(90deg, #5a4a20, #8a7030)"
+            ></div>
+            <div class="faction-name" style="color: #c8a840">Ганза</div>
+            <p class="faction-desc">
+              Торговый союз Кольцевой линии. Прагматики и купцы подземного мира.
+              Ни добрые, ни злые — только выгода. Самая стабильная сила в метро.
+            </p>
+          </div>
+
+          <div class="faction-card">
+            <div class="faction-img-wrap">
+              <img
+                src="img/Sparta_round_old.webp"
+                alt="Орден / Полис"
+                style="width: 100%; height: 100%; object-fit: contain"
+              />
+            </div>
+            <div
+              class="faction-bar"
+              style="background: linear-gradient(90deg, #1a3a5a, #204080)"
+            ></div>
+            <div class="faction-name" style="color: #6090c0">Орден / Полис</div>
+            <p class="faction-desc">
+              Хранители знаний и «Библиотеки». Рейнджеры Ордена — элита
+              выживания. Нейтральны к политике, верны только человечеству как
+              таковому.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline">
+      <div class="container">
+        <div class="section-label reveal">Хронология</div>
+        <h2 class="section-title reveal reveal-delay-1">
+          История<br />конца света
+        </h2>
+        <div class="timeline-track">
+          <div class="timeline-item">
+            <div class="timeline-year">1935</div>
+            <div class="timeline-title">Открытие московского метро</div>
+            <p class="timeline-text">
+              Первая линия советского метрополитена запущена в эксплуатацию. Уже
+              с самого начала инфраструктура проектировалась с учётом возможного
+              военного использования — глубокие укрытия, толстые стены,
+              многоуровневые тоннели. Никто не думал, что это когда-нибудь
+              пригодится по-настоящему.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">1970-е</div>
+            <div class="timeline-title">Строительство «Метро-2»</div>
+            <p class="timeline-text">
+              По данным западных спецслужб, в СССР начали строить параллельную
+              секретную систему метро для эвакуации правительства. Её
+              существование официально не подтверждено по сей день. В мире
+              Глуховского — это основа могущества Ордена и Полиса.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2013</div>
+            <div class="timeline-title">Ядерный удар · Начало конца</div>
+            <p class="timeline-text">
+              Война. Подробности неизвестны — кто ударил первым, сколько ракет
+              было выпущено. Большинство городов планеты уничтожены за считанные
+              минуты. Часть москвичей успевает спуститься в метро. Началась
+              новая эра.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2013–2020</div>
+            <div class="timeline-title">Первые годы: хаос и выживание</div>
+            <p class="timeline-text">
+              Паника, голод, болезни. Тоннели полны мутировавших существ. Первые
+              станции устанавливают контроль над своими участками, строят
+              баррикады, торгуют патронами. Рождается экономика апокалипсиса.
+              Кто сильнее — тот и прав.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2020-е</div>
+            <div class="timeline-title">Рождение фракций</div>
+            <p class="timeline-text">
+              Идеологи собирают вокруг себя общины. Четвёртый Рейх захватывает
+              северные станции. Красная Линия строит «социалистическую
+              республику». Ганза замыкает Кольцевую в торговую монополию. Полис
+              становится нейтральным городом учёных.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2033</div>
+            <div class="timeline-title">История Артёма начинается</div>
+            <p class="timeline-text">
+              На станцию ВДНХ нападают Тёмные. Молодой Артём получает задание
+              добраться до Полиса и предупредить об угрозе. Этот поход изменит
+              всё — и то, что он узнает в конце пути, разрушит все его
+              представления о добре, зле и смысле выживания.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="final">
+      <div class="container">
+        <h2 class="final-title reveal">
+          ВЫЖИТЬ.<br />ПОМНИТЬ.<br />НАДЕЯТЬСЯ.
+        </h2>
+        <p class="final-text reveal reveal-delay-1">
+          Метро — это зеркало. В каждом тоннеле, в каждом выстреле, в каждом
+          тихом разговоре у огня — отражение того, что мы есть. И что можем
+          потерять.
+        </p>
+        <div class="reveal reveal-delay-2">
+          <a
+            href="https://store.steampowered.com/app/286690/Metro_2033_Redux/"
+            target="_blank"
+            class="btn"
+            >Начать путь</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-logo">М · 2033</div>
+      <div class="footer-copy">
+        Фан-сайт · Вселенная создана Дмитрием Глуховским · 4A Games
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
